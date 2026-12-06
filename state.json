@@ -399,6 +399,16 @@
    "abi": "3d3f002e4e208812",
    "sha256": "08729b87f2b7260e66ee62c146dc80f669f33e864fa6f00f45745a3d86bc1d98",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/cogwork-0.4.3-v26.12.1/cogwork.zip"
+  },
+  {
+   "id": "showcase",
+   "version": "0.3.4",
+   "commit": "edd69b889adafb03c9ce93af86599c3a5fcc7949",
+   "target": "v26.12.1",
+   "auto": true,
+   "abi": "3d3f002e4e208812",
+   "sha256": "ccf4785594d058383cd3ad9e73b9112053b882fc8a2958db1f06d2090cc967f8",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/showcase-0.3.4-v26.12.1/showcase.zip"
   }
  ],
  "failed": [

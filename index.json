@@ -163,6 +163,16 @@
    "builds": [
     {
      "version": "0.3.4",
+     "weft": "v26.12.1",
+     "abi": "3d3f002e4e208812",
+     "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/showcase-0.3.4-v26.12.1/showcase.zip",
+     "sha256": "ccf4785594d058383cd3ad9e73b9112053b882fc8a2958db1f06d2090cc967f8",
+     "deps": [],
+     "verified": true,
+     "auto": true
+    },
+    {
+     "version": "0.3.4",
      "weft": "v26.11.8",
      "abi": "efa5d77eb7688e5d",
      "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/showcase-0.3.4-v26.11.8/showcase.zip",
