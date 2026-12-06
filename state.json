@@ -389,6 +389,16 @@
    "abi": "efa5d77eb7688e5d",
    "sha256": "fa799d9d7851730119ebe8ce10eebef15ad3f8dde63a9e72c3ed498c7d27ddf9",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/structgen-0.4.3-v26.11.8/structgen.zip"
+  },
+  {
+   "id": "cogwork",
+   "version": "0.4.3",
+   "commit": "edd69b889adafb03c9ce93af86599c3a5fcc7949",
+   "target": "v26.12.1",
+   "auto": true,
+   "abi": "3d3f002e4e208812",
+   "sha256": "08729b87f2b7260e66ee62c146dc80f669f33e864fa6f00f45745a3d86bc1d98",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/cogwork-0.4.3-v26.12.1/cogwork.zip"
   }
  ],
  "failed": [
