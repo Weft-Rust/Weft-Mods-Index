@@ -565,6 +565,20 @@
    "commit": "71c0af471159cb819d20b0867ae4b0ffa19a4676",
    "target": "v26.12.1",
    "auto": true
+  },
+  {
+   "id": "structgen",
+   "version": "0.4.4",
+   "commit": "71c0af471159cb819d20b0867ae4b0ffa19a4676",
+   "target": "v26.11.8",
+   "auto": false
+  },
+  {
+   "id": "structgen",
+   "version": "0.4.4",
+   "commit": "71c0af471159cb819d20b0867ae4b0ffa19a4676",
+   "target": "v26.12.1",
+   "auto": true
   }
  ]
 }
