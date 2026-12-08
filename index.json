@@ -1,6 +1,25 @@
 {
  "mods": [
   {
+   "id": "advanced_technology",
+   "builds": [
+    {
+     "version": "0.1.7",
+     "weft": "v26.12.1",
+     "abi": "3d3f002e4e208812",
+     "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/advanced_technology-0.1.7-v26.12.1/advanced_technology.zip",
+     "sha256": "ba628f0b24d9c4b372dd84b967db36a898f7c87d83a4e9e3cdcb9f44b6388b44",
+     "deps": [],
+     "verified": false,
+     "auto": false
+    }
+   ],
+   "name": "advanced_technology",
+   "summary": "Adds advanced technology as the focus of mid-late-game gameplay.",
+   "author": "L10nM4st3r",
+   "source": "https://github.com/L10nM4st3r/Weft-Mods"
+  },
+  {
    "id": "beauty_of_nature",
    "builds": [
     {

@@ -429,6 +429,16 @@
    "abi": "3d3f002e4e208812",
    "sha256": "78d9343cee75e13a90cdd8a7ad723413ca518748566962ca331b975c585adcef",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/keytips-0.1.2-v26.12.1/keytips.zip"
+  },
+  {
+   "id": "advanced_technology",
+   "version": "0.1.7",
+   "commit": "b11f376038c6cc540a797c33247f9984bffa97f3",
+   "target": "v26.12.1",
+   "auto": false,
+   "abi": "3d3f002e4e208812",
+   "sha256": "ba628f0b24d9c4b372dd84b967db36a898f7c87d83a4e9e3cdcb9f44b6388b44",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/advanced_technology-0.1.7-v26.12.1/advanced_technology.zip"
   }
  ],
  "failed": [
