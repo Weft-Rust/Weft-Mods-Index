@@ -72,6 +72,16 @@
    "id": "cogwork",
    "builds": [
     {
+     "version": "0.4.4",
+     "weft": "v26.12.1",
+     "abi": "3d3f002e4e208812",
+     "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/cogwork-0.4.4-v26.12.1/cogwork.zip",
+     "sha256": "1921cc7a4dd87005600ca5d780fa757d44853459a73e26ce6e4b06b3b0ac8f0a",
+     "deps": [],
+     "verified": false,
+     "auto": true
+    },
+    {
      "version": "0.4.3",
      "weft": "v26.12.1",
      "abi": "3d3f002e4e208812",

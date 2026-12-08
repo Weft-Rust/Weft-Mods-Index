@@ -449,6 +449,16 @@
    "abi": "3d3f002e4e208812",
    "sha256": "5ec03e98c016f92bc7c0e8aa2107ec1eebadcf7b67c5a5cb04ae7f0db47a05e1",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/beauty_of_nature-0.2.0-v26.12.1/beauty_of_nature.zip"
+  },
+  {
+   "id": "cogwork",
+   "version": "0.4.4",
+   "commit": "71c0af471159cb819d20b0867ae4b0ffa19a4676",
+   "target": "v26.12.1",
+   "auto": true,
+   "abi": "3d3f002e4e208812",
+   "sha256": "1921cc7a4dd87005600ca5d780fa757d44853459a73e26ce6e4b06b3b0ac8f0a",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/cogwork-0.4.4-v26.12.1/cogwork.zip"
   }
  ],
  "failed": [
@@ -521,6 +531,13 @@
    "commit": "41d362fe77647d5bfd7ff9fd10e76048130bc857",
    "target": "v26.12.1",
    "auto": true
+  },
+  {
+   "id": "cogwork",
+   "version": "0.4.4",
+   "commit": "71c0af471159cb819d20b0867ae4b0ffa19a4676",
+   "target": "v26.11.8",
+   "auto": false
   }
  ]
 }
