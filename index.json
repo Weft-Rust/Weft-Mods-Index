@@ -159,6 +159,25 @@
    "source": "https://github.com/Zorro909/weft-mods"
   },
   {
+   "id": "keytips",
+   "builds": [
+    {
+     "version": "0.1.2",
+     "weft": "v26.12.1",
+     "abi": "3d3f002e4e208812",
+     "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/keytips-0.1.2-v26.12.1/keytips.zip",
+     "sha256": "78d9343cee75e13a90cdd8a7ad723413ca518748566962ca331b975c585adcef",
+     "deps": [],
+     "verified": false,
+     "auto": false
+    }
+   ],
+   "name": "keytips",
+   "summary": "Adds keyword tooltips to every block or item in a very Terraria-like style.",
+   "author": "L10nM4st3r",
+   "source": "https://github.com/L10nM4st3r/Weft-Mods"
+  },
+  {
    "id": "showcase",
    "builds": [
     {
