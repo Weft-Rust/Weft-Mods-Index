@@ -469,6 +469,16 @@
    "abi": "efa5d77eb7688e5d",
    "sha256": "d95033d71ac994f5442428b06cc66ab85df12cce6c8696c5a1487fe784018f7d",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/showcase-0.3.5-v26.11.8/showcase.zip"
+  },
+  {
+   "id": "slow_start",
+   "version": "0.2.0",
+   "commit": "363e5857960c8e80da5a646bb0f0afdab46a67cd",
+   "target": "v26.12.1",
+   "auto": false,
+   "abi": "3d3f002e4e208812",
+   "sha256": "993261ac512a4f99f6018a6064e565b58705267ff33c40652506683a73328eda",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/slow_start-0.2.0-v26.12.1/slow_start.zip"
   }
  ],
  "failed": [

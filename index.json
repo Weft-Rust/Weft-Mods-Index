@@ -349,6 +349,18 @@
    "id": "slow_start",
    "builds": [
     {
+     "version": "0.2.0",
+     "weft": "v26.12.1",
+     "abi": "3d3f002e4e208812",
+     "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/slow_start-0.2.0-v26.12.1/slow_start.zip",
+     "sha256": "993261ac512a4f99f6018a6064e565b58705267ff33c40652506683a73328eda",
+     "deps": [
+      "beauty_of_nature"
+     ],
+     "verified": false,
+     "auto": false
+    },
+    {
      "version": "0.1.5",
      "weft": "v26.11.6",
      "abi": "d7384099585bbb46",
