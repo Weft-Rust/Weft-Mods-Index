@@ -439,6 +439,16 @@
    "abi": "3d3f002e4e208812",
    "sha256": "ba628f0b24d9c4b372dd84b967db36a898f7c87d83a4e9e3cdcb9f44b6388b44",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/advanced_technology-0.1.7-v26.12.1/advanced_technology.zip"
+  },
+  {
+   "id": "beauty_of_nature",
+   "version": "0.2.0",
+   "commit": "363e5857960c8e80da5a646bb0f0afdab46a67cd",
+   "target": "v26.12.1",
+   "auto": false,
+   "abi": "3d3f002e4e208812",
+   "sha256": "5ec03e98c016f92bc7c0e8aa2107ec1eebadcf7b67c5a5cb04ae7f0db47a05e1",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/beauty_of_nature-0.2.0-v26.12.1/beauty_of_nature.zip"
   }
  ],
  "failed": [

@@ -23,6 +23,16 @@
    "id": "beauty_of_nature",
    "builds": [
     {
+     "version": "0.2.0",
+     "weft": "v26.12.1",
+     "abi": "3d3f002e4e208812",
+     "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/beauty_of_nature-0.2.0-v26.12.1/beauty_of_nature.zip",
+     "sha256": "5ec03e98c016f92bc7c0e8aa2107ec1eebadcf7b67c5a5cb04ae7f0db47a05e1",
+     "deps": [],
+     "verified": false,
+     "auto": false
+    },
+    {
      "version": "0.1.7",
      "weft": "v26.11.6",
      "abi": "d7384099585bbb46",
