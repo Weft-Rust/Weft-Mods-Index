@@ -220,6 +220,16 @@
    "id": "showcase",
    "builds": [
     {
+     "version": "0.3.5",
+     "weft": "v26.11.8",
+     "abi": "efa5d77eb7688e5d",
+     "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/showcase-0.3.5-v26.11.8/showcase.zip",
+     "sha256": "d95033d71ac994f5442428b06cc66ab85df12cce6c8696c5a1487fe784018f7d",
+     "deps": [],
+     "verified": false,
+     "auto": false
+    },
+    {
      "version": "0.3.4",
      "weft": "v26.12.1",
      "abi": "3d3f002e4e208812",
