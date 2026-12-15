@@ -529,6 +529,16 @@
    "abi": "93ec71cd0d88f3aa",
    "sha256": "f420d6aa29d2f19fabb74376aaa3e577a14a5106f206794b489a5a9c8816a20e",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/slow_start-0.2.0-v26.12.2/slow_start.zip"
+  },
+  {
+   "id": "structgen",
+   "version": "0.4.5",
+   "commit": "c9867f105a6177e3d0157a5075ef6c7428b3885a",
+   "target": "v26.12.2",
+   "auto": true,
+   "abi": "93ec71cd0d88f3aa",
+   "sha256": "537ad7ed9f6342a716689ec66fd8157de364cef9df530ff0d1fb978d9635646b",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/structgen-0.4.5-v26.12.2/structgen.zip"
   }
  ],
  "failed": [

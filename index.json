@@ -461,6 +461,16 @@
    "builds": [
     {
      "version": "0.4.5",
+     "weft": "v26.12.2",
+     "abi": "93ec71cd0d88f3aa",
+     "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/structgen-0.4.5-v26.12.2/structgen.zip",
+     "sha256": "537ad7ed9f6342a716689ec66fd8157de364cef9df530ff0d1fb978d9635646b",
+     "deps": [],
+     "verified": false,
+     "auto": true
+    },
+    {
+     "version": "0.4.5",
      "weft": "v26.12.1",
      "abi": "3d3f002e4e208812",
      "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/structgen-0.4.5-v26.12.1/structgen.zip",
