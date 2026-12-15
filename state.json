@@ -626,6 +626,13 @@
    "commit": "363e5857960c8e80da5a646bb0f0afdab46a67cd",
    "target": "v26.12.2",
    "auto": true
+  },
+  {
+   "id": "cogwork",
+   "version": "0.4.5",
+   "commit": "c9867f105a6177e3d0157a5075ef6c7428b3885a",
+   "target": "v26.12.2",
+   "auto": true
   }
  ]
 }
