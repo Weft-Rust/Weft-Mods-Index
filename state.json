@@ -519,6 +519,16 @@
    "abi": "93ec71cd0d88f3aa",
    "sha256": "776f67779f54d49ef919c3997f7da4928ad71a7be006d763338281ca59d3f76a",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/advanced_technology-0.1.7-v26.12.2/advanced_technology.zip"
+  },
+  {
+   "id": "slow_start",
+   "version": "0.2.0",
+   "commit": "363e5857960c8e80da5a646bb0f0afdab46a67cd",
+   "target": "v26.12.2",
+   "auto": true,
+   "abi": "93ec71cd0d88f3aa",
+   "sha256": "f420d6aa29d2f19fabb74376aaa3e577a14a5106f206794b489a5a9c8816a20e",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/slow_start-0.2.0-v26.12.2/slow_start.zip"
   }
  ],
  "failed": [
