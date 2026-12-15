@@ -640,6 +640,13 @@
    "commit": "b11f376038c6cc540a797c33247f9984bffa97f3",
    "target": "v26.12.2",
    "auto": true
+  },
+  {
+   "id": "showcase",
+   "version": "0.3.6",
+   "commit": "c9867f105a6177e3d0157a5075ef6c7428b3885a",
+   "target": "v26.12.2",
+   "auto": true
   }
  ]
 }
