@@ -667,6 +667,13 @@
    "commit": "c9867f105a6177e3d0157a5075ef6c7428b3885a",
    "target": "v26.12.2",
    "auto": true
+  },
+  {
+   "id": "tetanus",
+   "version": "0.1.4",
+   "commit": "41d362fe77647d5bfd7ff9fd10e76048130bc857",
+   "target": "v26.12.2",
+   "auto": true
   }
  ]
 }
