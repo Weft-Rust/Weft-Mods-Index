@@ -509,6 +509,16 @@
    "abi": "3d3f002e4e208812",
    "sha256": "b57de5c5207fb0b5fc8c88e4d810d8d3bfb2a653f675b8df5d8f388342842a43",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/showcase-0.3.6-v26.12.1/showcase.zip"
+  },
+  {
+   "id": "advanced_technology",
+   "version": "0.1.7",
+   "commit": "b11f376038c6cc540a797c33247f9984bffa97f3",
+   "target": "v26.12.2",
+   "auto": true,
+   "abi": "93ec71cd0d88f3aa",
+   "sha256": "776f67779f54d49ef919c3997f7da4928ad71a7be006d763338281ca59d3f76a",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/advanced_technology-0.1.7-v26.12.2/advanced_technology.zip"
   }
  ],
  "failed": [

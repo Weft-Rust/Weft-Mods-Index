@@ -5,6 +5,16 @@
    "builds": [
     {
      "version": "0.1.7",
+     "weft": "v26.12.2",
+     "abi": "93ec71cd0d88f3aa",
+     "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/advanced_technology-0.1.7-v26.12.2/advanced_technology.zip",
+     "sha256": "776f67779f54d49ef919c3997f7da4928ad71a7be006d763338281ca59d3f76a",
+     "deps": [],
+     "verified": false,
+     "auto": true
+    },
+    {
+     "version": "0.1.7",
      "weft": "v26.12.1",
      "abi": "3d3f002e4e208812",
      "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/advanced_technology-0.1.7-v26.12.1/advanced_technology.zip",
