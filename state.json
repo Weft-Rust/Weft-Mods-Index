@@ -714,6 +714,13 @@
    "commit": "41d362fe77647d5bfd7ff9fd10e76048130bc857",
    "target": "v26.12.2",
    "auto": true
+  },
+  {
+   "id": "keytips",
+   "version": "0.1.4",
+   "commit": "2d38538508436c3062df0a1d68935d2b99009a9b",
+   "target": "v26.12.2",
+   "auto": false
   }
  ]
 }
