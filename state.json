@@ -539,6 +539,16 @@
    "abi": "93ec71cd0d88f3aa",
    "sha256": "537ad7ed9f6342a716689ec66fd8157de364cef9df530ff0d1fb978d9635646b",
    "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/structgen-0.4.5-v26.12.2/structgen.zip"
+  },
+  {
+   "id": "world_builder",
+   "version": "0.1.1",
+   "commit": "2d38538508436c3062df0a1d68935d2b99009a9b",
+   "target": "v26.12.2",
+   "auto": false,
+   "abi": "93ec71cd0d88f3aa",
+   "sha256": "19f7862a41d44b4ecaa9e8f2b5c9a14c6b0ca3a9422931dc8fbb08c41ee10812",
+   "url": "https://github.com/Weft-Rust/Weft-Mods-Index/releases/download/world_builder-0.1.1-v26.12.2/world_builder.zip"
   }
  ],
  "failed": [
