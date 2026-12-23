@@ -721,6 +721,13 @@
    "commit": "2d38538508436c3062df0a1d68935d2b99009a9b",
    "target": "v26.12.2",
    "auto": false
+  },
+  {
+   "id": "showcase",
+   "version": "0.3.7",
+   "commit": "f7c4914f3edc1b2a54d35fadfef4c9703ddf3971",
+   "target": "v26.12.2",
+   "auto": false
   }
  ]
 }
